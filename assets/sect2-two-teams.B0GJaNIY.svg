@@ -30,7 +30,7 @@
 <path d="M510.0,575 Q400.0,520 285,478" fill="none" stroke="#b8860b" stroke-width="3" marker-end="url(#a1)"/>
 <path d="M590.0,575 Q700.0,520 815,478" fill="none" stroke="#1f5fa8" stroke-width="3" marker-end="url(#a2)"/>
 <text x="330.0" y="545.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#b8860b" dominant-baseline="central">mọc buổi SÁNG</text>
-<text x="330.0" y="563.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#b8860b" dominant-baseline="central">→ hoan hỷ cùng Sun</text>
+<text x="330.0" y="563.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#b8860b" dominant-baseline="central">→ rejoice cùng Sun</text>
 <text x="770.0" y="545.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fa8" dominant-baseline="central">mọc buổi CHIỀU</text>
-<text x="770.0" y="563.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f5fa8" dominant-baseline="central">→ hoan hỷ cùng Moon</text>
+<text x="770.0" y="563.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f5fa8" dominant-baseline="central">→ rejoice cùng Moon</text>
 </svg>

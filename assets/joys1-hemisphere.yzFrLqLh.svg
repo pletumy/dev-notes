@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 930" width="1560" height="930" font-family="DejaVu Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1560" height="930" fill="#fff"/>
+<text x="380.0" y="28.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">Kennedy: lá số NGÀY</text>
+<text x="380.0" y="56.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" dominant-baseline="central">Sun trên chân trời: nửa trên = nửa ngày</text>
+<path d="M380,440 L591.2,371.5 A222,222 0 0 0 311.5,228.8 A222,222 0 0 0 168.8,508.5 Z" fill="#fff1b8" opacity="1"/>
+<path d="M380,440 L168.8,508.5 A222,222 0 0 0 448.5,651.2 A222,222 0 0 0 591.2,371.5 Z" fill="#c5cfe0" opacity="1"/>
+<path d="M80.0,440.0 A300,300 0 0 0 120.2,590.0 L163.5,565.0 A250,250 0 0 1 130.0,440.0 Z" fill="#dcecf7" stroke="#aaa"/>
+<path d="M130.0,440.0 A250,250 0 0 0 163.5,565.0 L187.7,551.0 A222,222 0 0 1 158.0,440.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="114.4" y="511.2" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♏</text>
+<text x="152.0" y="501.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">1</text>
+<path d="M120.2,590.0 A300,300 0 0 0 230.0,699.8 L255.0,656.5 A250,250 0 0 1 163.5,565.0 Z" fill="#fde8dc" stroke="#aaa"/>
+<path d="M163.5,565.0 A250,250 0 0 0 255.0,656.5 L269.0,632.3 A222,222 0 0 1 187.7,551.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="185.5" y="634.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♐</text>
+<text x="213.1" y="606.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">2</text>
+<path d="M230.0,699.8 A300,300 0 0 0 380.0,740.0 L380.0,690.0 A250,250 0 0 1 255.0,656.5 Z" fill="#e9f1dc" stroke="#aaa"/>
+<path d="M255.0,656.5 A250,250 0 0 0 380.0,690.0 L380.0,662.0 A222,222 0 0 1 269.0,632.3 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="308.8" y="705.6" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♑</text>
+<text x="318.9" y="668.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">3</text>
+<path d="M380.0,740.0 A300,300 0 0 0 530.0,699.8 L505.0,656.5 A250,250 0 0 1 380.0,690.0 Z" fill="#fff6d6" stroke="#aaa"/>
+<path d="M380.0,690.0 A250,250 0 0 0 505.0,656.5 L491.0,632.3 A222,222 0 0 1 380.0,662.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="451.2" y="705.6" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♒</text>
+<text x="441.1" y="668.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">4</text>
+<path d="M530.0,699.8 A300,300 0 0 0 639.8,590.0 L596.5,565.0 A250,250 0 0 1 505.0,656.5 Z" fill="#dcecf7" stroke="#aaa"/>
+<path d="M505.0,656.5 A250,250 0 0 0 596.5,565.0 L572.3,551.0 A222,222 0 0 1 491.0,632.3 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="574.5" y="634.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♓</text>
+<text x="546.9" y="606.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">5</text>
+<path d="M639.8,590.0 A300,300 0 0 0 680.0,440.0 L630.0,440.0 A250,250 0 0 1 596.5,565.0 Z" fill="#fde8dc" stroke="#aaa"/>
+<path d="M596.5,565.0 A250,250 0 0 0 630.0,440.0 L602.0,440.0 A222,222 0 0 1 572.3,551.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="645.6" y="511.2" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♈</text>
+<text x="608.0" y="501.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">6</text>
+<path d="M680.0,440.0 A300,300 0 0 0 639.8,290.0 L596.5,315.0 A250,250 0 0 1 630.0,440.0 Z" fill="#e9f1dc" stroke="#aaa"/>
+<path d="M630.0,440.0 A250,250 0 0 0 596.5,315.0 L572.3,329.0 A222,222 0 0 1 602.0,440.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="645.6" y="368.8" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♉</text>
+<text x="608.0" y="378.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">7</text>
+<path d="M639.8,290.0 A300,300 0 0 0 530.0,180.2 L505.0,223.5 A250,250 0 0 1 596.5,315.0 Z" fill="#fff6d6" stroke="#aaa"/>
+<path d="M596.5,315.0 A250,250 0 0 0 505.0,223.5 L491.0,247.7 A222,222 0 0 1 572.3,329.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="574.5" y="245.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♊</text>
+<text x="546.9" y="273.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">8</text>
+<path d="M530.0,180.2 A300,300 0 0 0 380.0,140.0 L380.0,190.0 A250,250 0 0 1 505.0,223.5 Z" fill="#dcecf7" stroke="#aaa"/>
+<path d="M505.0,223.5 A250,250 0 0 0 380.0,190.0 L380.0,218.0 A222,222 0 0 1 491.0,247.7 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="451.2" y="174.4" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♋</text>
+<text x="441.1" y="212.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">9</text>
+<path d="M380.0,140.0 A300,300 0 0 0 230.0,180.2 L255.0,223.5 A250,250 0 0 1 380.0,190.0 Z" fill="#fde8dc" stroke="#aaa"/>
+<path d="M380.0,190.0 A250,250 0 0 0 255.0,223.5 L269.0,247.7 A222,222 0 0 1 380.0,218.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="308.8" y="174.4" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♌</text>
+<text x="318.9" y="212.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">10</text>
+<path d="M230.0,180.2 A300,300 0 0 0 120.2,290.0 L163.5,315.0 A250,250 0 0 1 255.0,223.5 Z" fill="#e9f1dc" stroke="#aaa"/>
+<path d="M255.0,223.5 A250,250 0 0 0 163.5,315.0 L187.7,329.0 A222,222 0 0 1 269.0,247.7 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="185.5" y="245.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♍</text>
+<text x="213.1" y="273.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">11</text>
+<path d="M120.2,290.0 A300,300 0 0 0 80.0,440.0 L130.0,440.0 A250,250 0 0 1 163.5,315.0 Z" fill="#fff6d6" stroke="#aaa"/>
+<path d="M163.5,315.0 A250,250 0 0 0 130.0,440.0 L158.0,440.0 A222,222 0 0 1 187.7,329.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="114.4" y="368.8" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♎</text>
+<text x="152.0" y="378.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">12</text>
+<circle cx="380" cy="440" r="222" fill="none" stroke="#999"/>
+<line x1="380" y1="440" x2="81.3" y2="536.9" stroke="#c0392b" stroke-width="5"/>
+<text x="58.5" y="544.3" font-size="15" text-anchor="middle" font-weight="bold" fill="#c0392b" dominant-baseline="central">ASC</text>
+<line x1="380" y1="440" x2="678.7" y2="343.1" stroke="#c0392b" stroke-width="5"/>
+<text x="701.5" y="335.7" font-size="15" text-anchor="middle" font-weight="bold" fill="#c0392b" dominant-baseline="central">DSC</text>
+<text x="380.0" y="373.4" font-size="13" text-anchor="middle" font-weight="bold" fill="#8a6d00" dominant-baseline="central">TRÊN chân trời</text>
+<text x="380.0" y="391.4" font-size="12" text-anchor="middle" font-weight="bold" fill="#8a6d00" dominant-baseline="central">NỬA NGÀY (có Sun)</text>
+<text x="380.0" y="511.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#34425e" dominant-baseline="central">DƯỚI chân trời</text>
+<text x="380.0" y="529.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#34425e" dominant-baseline="central">NỬA ĐÊM (không có Sun)</text>
+<circle cx="601.3" cy="457.0" r="4" fill="#333"/>
+<line x1="601.3" y1="457.0" x2="546.5" y2="452.8" stroke="#777"/>
+<circle cx="546.5" cy="452.8" r="19" fill="#c8f0d6" stroke="#2e9e5b" stroke-width="3.5"/>
+<text x="546.5" y="452.8" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">☽</text>
+<circle cx="563.5" cy="435.8" r="9" fill="#2e9e5b"/><text x="563.5" y="435.8" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✓</text>
+<text x="546.5" y="483.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="251.6" cy="621.1" r="4" fill="#333"/>
+<line x1="251.6" y1="621.1" x2="283.4" y2="576.2" stroke="#777"/>
+<circle cx="283.4" cy="576.2" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="283.4" y="576.2" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♄</text>
+<circle cx="300.4" cy="559.2" r="9" fill="#d32f2f"/><text x="300.4" y="559.2" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="283.4" y="607.2" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<circle cx="223.5" cy="282.5" r="4" fill="#333"/>
+<line x1="223.5" y1="282.5" x2="262.3" y2="321.5" stroke="#777"/>
+<circle cx="262.3" cy="321.5" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="262.3" y="321.5" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♂</text>
+<circle cx="279.3" cy="304.5" r="9" fill="#d32f2f"/><text x="279.3" y="304.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="262.3" y="352.5" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="360.1" cy="218.9" r="4" fill="#333"/>
+<line x1="360.1" y1="218.9" x2="341.7" y2="277.5" stroke="#777"/>
+<circle cx="341.7" cy="277.5" r="19" fill="#eeeeee" stroke="#888" stroke-width="3.5"/>
+<text x="341.7" y="277.5" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">☉</text>
+<circle cx="358.7" cy="260.5" r="9" fill="#888"/><text x="358.7" y="260.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">–</text>
+<text x="341.7" y="308.5" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<circle cx="370.7" cy="218.2" r="4" fill="#333"/>
+<line x1="370.7" y1="218.2" x2="396.7" y2="273.8" stroke="#777"/>
+<circle cx="396.7" cy="273.8" r="19" fill="#c8f0d6" stroke="#2e9e5b" stroke-width="3.5"/>
+<text x="396.7" y="273.8" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">☿</text>
+<circle cx="413.7" cy="256.8" r="9" fill="#2e9e5b"/><text x="413.7" y="256.8" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✓</text>
+<text x="396.7" y="304.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<circle cx="517.4" cy="265.6" r="4" fill="#333"/>
+<line x1="517.4" y1="265.6" x2="475.8" y2="303.2" stroke="#777"/>
+<circle cx="475.8" cy="303.2" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="475.8" y="303.2" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♀</text>
+<circle cx="492.8" cy="286.2" r="9" fill="#d32f2f"/><text x="492.8" y="286.2" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="475.8" y="334.2" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="552.0" cy="299.6" r="4" fill="#333"/>
+<line x1="552.0" y1="299.6" x2="515.1" y2="341.8" stroke="#777"/>
+<circle cx="515.1" cy="341.8" r="19" fill="#c8f0d6" stroke="#2e9e5b" stroke-width="3.5"/>
+<text x="515.1" y="341.8" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♃</text>
+<circle cx="532.1" cy="324.8" r="9" fill="#2e9e5b"/><text x="532.1" y="324.8" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✓</text>
+<text x="515.1" y="372.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<text x="1160.0" y="28.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">Picasso: lá số ĐÊM</text>
+<text x="1160.0" y="56.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" dominant-baseline="central">Sun dưới chân trời: nửa dưới = nửa ngày</text>
+<path d="M1160,440 L1380.9,418.2 A222,222 0 0 0 1138.2,219.1 A222,222 0 0 0 939.1,461.8 Z" fill="#fff1b8" opacity="1"/>
+<path d="M1160,440 L939.1,461.8 A222,222 0 0 0 1181.8,660.9 A222,222 0 0 0 1380.9,418.2 Z" fill="#c5cfe0" opacity="1"/>
+<path d="M860.0,440.0 A300,300 0 0 0 900.2,590.0 L943.5,565.0 A250,250 0 0 1 910.0,440.0 Z" fill="#fde8dc" stroke="#aaa"/>
+<path d="M910.0,440.0 A250,250 0 0 0 943.5,565.0 L967.7,551.0 A222,222 0 0 1 938.0,440.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="894.4" y="511.2" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♌</text>
+<text x="932.0" y="501.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">1</text>
+<path d="M900.2,590.0 A300,300 0 0 0 1010.0,699.8 L1035.0,656.5 A250,250 0 0 1 943.5,565.0 Z" fill="#e9f1dc" stroke="#aaa"/>
+<path d="M943.5,565.0 A250,250 0 0 0 1035.0,656.5 L1049.0,632.3 A222,222 0 0 1 967.7,551.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="965.5" y="634.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♍</text>
+<text x="993.1" y="606.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">2</text>
+<path d="M1010.0,699.8 A300,300 0 0 0 1160.0,740.0 L1160.0,690.0 A250,250 0 0 1 1035.0,656.5 Z" fill="#fff6d6" stroke="#aaa"/>
+<path d="M1035.0,656.5 A250,250 0 0 0 1160.0,690.0 L1160.0,662.0 A222,222 0 0 1 1049.0,632.3 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1088.8" y="705.6" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♎</text>
+<text x="1098.9" y="668.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">3</text>
+<path d="M1160.0,740.0 A300,300 0 0 0 1310.0,699.8 L1285.0,656.5 A250,250 0 0 1 1160.0,690.0 Z" fill="#dcecf7" stroke="#aaa"/>
+<path d="M1160.0,690.0 A250,250 0 0 0 1285.0,656.5 L1271.0,632.3 A222,222 0 0 1 1160.0,662.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1231.2" y="705.6" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♏</text>
+<text x="1221.1" y="668.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">4</text>
+<path d="M1310.0,699.8 A300,300 0 0 0 1419.8,590.0 L1376.5,565.0 A250,250 0 0 1 1285.0,656.5 Z" fill="#fde8dc" stroke="#aaa"/>
+<path d="M1285.0,656.5 A250,250 0 0 0 1376.5,565.0 L1352.3,551.0 A222,222 0 0 1 1271.0,632.3 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1354.5" y="634.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♐</text>
+<text x="1326.9" y="606.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">5</text>
+<path d="M1419.8,590.0 A300,300 0 0 0 1460.0,440.0 L1410.0,440.0 A250,250 0 0 1 1376.5,565.0 Z" fill="#e9f1dc" stroke="#aaa"/>
+<path d="M1376.5,565.0 A250,250 0 0 0 1410.0,440.0 L1382.0,440.0 A222,222 0 0 1 1352.3,551.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1425.6" y="511.2" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♑</text>
+<text x="1388.0" y="501.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">6</text>
+<path d="M1460.0,440.0 A300,300 0 0 0 1419.8,290.0 L1376.5,315.0 A250,250 0 0 1 1410.0,440.0 Z" fill="#fff6d6" stroke="#aaa"/>
+<path d="M1410.0,440.0 A250,250 0 0 0 1376.5,315.0 L1352.3,329.0 A222,222 0 0 1 1382.0,440.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1425.6" y="368.8" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♒</text>
+<text x="1388.0" y="378.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">7</text>
+<path d="M1419.8,290.0 A300,300 0 0 0 1310.0,180.2 L1285.0,223.5 A250,250 0 0 1 1376.5,315.0 Z" fill="#dcecf7" stroke="#aaa"/>
+<path d="M1376.5,315.0 A250,250 0 0 0 1285.0,223.5 L1271.0,247.7 A222,222 0 0 1 1352.3,329.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1354.5" y="245.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♓</text>
+<text x="1326.9" y="273.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">8</text>
+<path d="M1310.0,180.2 A300,300 0 0 0 1160.0,140.0 L1160.0,190.0 A250,250 0 0 1 1285.0,223.5 Z" fill="#fde8dc" stroke="#aaa"/>
+<path d="M1285.0,223.5 A250,250 0 0 0 1160.0,190.0 L1160.0,218.0 A222,222 0 0 1 1271.0,247.7 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1231.2" y="174.4" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♈</text>
+<text x="1221.1" y="212.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">9</text>
+<path d="M1160.0,140.0 A300,300 0 0 0 1010.0,180.2 L1035.0,223.5 A250,250 0 0 1 1160.0,190.0 Z" fill="#e9f1dc" stroke="#aaa"/>
+<path d="M1160.0,190.0 A250,250 0 0 0 1035.0,223.5 L1049.0,247.7 A222,222 0 0 1 1160.0,218.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="1088.8" y="174.4" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♉</text>
+<text x="1098.9" y="212.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">10</text>
+<path d="M1010.0,180.2 A300,300 0 0 0 900.2,290.0 L943.5,315.0 A250,250 0 0 1 1035.0,223.5 Z" fill="#fff6d6" stroke="#aaa"/>
+<path d="M1035.0,223.5 A250,250 0 0 0 943.5,315.0 L967.7,329.0 A222,222 0 0 1 1049.0,247.7 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="965.5" y="245.5" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♊</text>
+<text x="993.1" y="273.1" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">11</text>
+<path d="M900.2,290.0 A300,300 0 0 0 860.0,440.0 L910.0,440.0 A250,250 0 0 1 943.5,315.0 Z" fill="#dcecf7" stroke="#aaa"/>
+<path d="M943.5,315.0 A250,250 0 0 0 910.0,440.0 L938.0,440.0 A222,222 0 0 1 967.7,329.0 Z" fill="#fff" stroke="#bbb" opacity=".85"/>
+<text x="894.4" y="368.8" font-size="19" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="central">♋</text>
+<text x="932.0" y="378.9" font-size="13" text-anchor="middle" font-weight="bold" fill="#888" dominant-baseline="central">12</text>
+<circle cx="1160" cy="440" r="222" fill="none" stroke="#999"/>
+<line x1="1160" y1="440" x2="847.5" y2="470.8" stroke="#c0392b" stroke-width="5"/>
+<text x="823.6" y="473.2" font-size="15" text-anchor="middle" font-weight="bold" fill="#c0392b" dominant-baseline="central">ASC</text>
+<line x1="1160" y1="440" x2="1472.5" y2="409.2" stroke="#c0392b" stroke-width="5"/>
+<text x="1496.4" y="406.8" font-size="15" text-anchor="middle" font-weight="bold" fill="#c0392b" dominant-baseline="central">DSC</text>
+<text x="1160.0" y="373.4" font-size="13" text-anchor="middle" font-weight="bold" fill="#8a6d00" dominant-baseline="central">TRÊN chân trời</text>
+<text x="1160.0" y="391.4" font-size="12" text-anchor="middle" font-weight="bold" fill="#8a6d00" dominant-baseline="central">NỬA ĐÊM (không có Sun)</text>
+<text x="1160.0" y="511.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#34425e" dominant-baseline="central">DƯỚI chân trời</text>
+<text x="1160.0" y="529.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#34425e" dominant-baseline="central">NỬA NGÀY (có Sun)</text>
+<circle cx="1297.3" cy="614.5" r="4" fill="#333"/>
+<line x1="1297.3" y1="614.5" x2="1268.9" y2="566.6" stroke="#777"/>
+<circle cx="1268.9" cy="566.6" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="1268.9" y="566.6" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">☽</text>
+<circle cx="1285.9" cy="549.6" r="9" fill="#d32f2f"/><text x="1285.9" y="549.6" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="1268.9" y="597.6" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="1251.1" cy="642.4" r="4" fill="#333"/>
+<line x1="1251.1" y1="642.4" x2="1221.8" y2="595.1" stroke="#777"/>
+<circle cx="1221.8" cy="595.1" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="1221.8" y="595.1" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">☿</text>
+<circle cx="1238.8" cy="578.1" r="9" fill="#d32f2f"/><text x="1238.8" y="578.1" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="1221.8" y="626.1" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="1170.5" cy="661.8" r="4" fill="#333"/>
+<line x1="1170.5" y1="661.8" x2="1167.9" y2="606.8" stroke="#777"/>
+<circle cx="1167.9" cy="606.8" r="19" fill="#eeeeee" stroke="#888" stroke-width="3.5"/>
+<text x="1167.9" y="606.8" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">☉</text>
+<circle cx="1184.9" cy="589.8" r="9" fill="#888"/><text x="1184.9" y="589.8" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">–</text>
+<text x="1167.9" y="637.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<circle cx="1064.5" cy="640.4" r="4" fill="#333"/>
+<line x1="1064.5" y1="640.4" x2="1088.1" y2="590.8" stroke="#777"/>
+<circle cx="1088.1" cy="590.8" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="1088.1" y="590.8" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♀</text>
+<circle cx="1105.1" cy="573.8" r="9" fill="#d32f2f"/><text x="1105.1" y="573.8" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="1088.1" y="621.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="948.5" cy="372.7" r="4" fill="#333"/>
+<line x1="948.5" y1="372.7" x2="1000.9" y2="389.4" stroke="#777"/>
+<circle cx="1000.9" cy="389.4" r="19" fill="#c8f0d6" stroke="#2e9e5b" stroke-width="3.5"/>
+<text x="1000.9" y="389.4" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♂</text>
+<circle cx="1017.9" cy="372.4" r="9" fill="#2e9e5b"/><text x="1017.9" y="372.4" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✓</text>
+<text x="1000.9" y="420.4" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội đêm</text>
+<circle cx="1071.3" cy="236.5" r="4" fill="#333"/>
+<line x1="1071.3" y1="236.5" x2="1086.8" y2="289.9" stroke="#777"/>
+<circle cx="1086.8" cy="289.9" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="1086.8" y="289.9" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♃</text>
+<circle cx="1103.8" cy="272.9" r="9" fill="#d32f2f"/><text x="1103.8" y="272.9" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="1086.8" y="320.9" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<circle cx="1123.6" cy="221.0" r="4" fill="#333"/>
+<line x1="1123.6" y1="221.0" x2="1139.6" y2="274.2" stroke="#777"/>
+<circle cx="1139.6" cy="274.2" r="19" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3.5"/>
+<text x="1139.6" y="274.2" font-size="21" text-anchor="middle" font-weight="bold" fill="#222" dominant-baseline="central">♄</text>
+<circle cx="1156.6" cy="257.2" r="9" fill="#d32f2f"/><text x="1156.6" y="257.2" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" dominant-baseline="central">✗</text>
+<text x="1139.6" y="305.2" font-size="10" text-anchor="middle" font-weight="normal" fill="#333" dominant-baseline="central">đội ngày</text>
+<circle cx="60" cy="860" r="11" fill="#c8f0d6" stroke="#2e9e5b" stroke-width="3"/><text x="80.0" y="860.0" font-size="14" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="central">✓ = hành tinh "rejoice" (rejoice) theo điều kiện này</text>
+<circle cx="60" cy="888" r="11" fill="#ffd6d6" stroke="#d32f2f" stroke-width="3"/><text x="80.0" y="888.0" font-size="14" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="central">✗ = không rejoice (trung tính, chưa phải xấu đi)</text>
+<circle cx="640" cy="860" r="11" fill="#eeeeee" stroke="#888" stroke-width="3"/><text x="660.0" y="860.0" font-size="14" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="central">– = không áp dụng cho hành tinh này</text>
+<text x="1520.0" y="854.0" font-size="13" text-anchor="end" font-weight="normal" fill="#444" dominant-baseline="central">Đội ngày vui khi ở CÙNG nửa với Sun.</text>
+<text x="1520.0" y="876.0" font-size="13" text-anchor="end" font-weight="normal" fill="#444" dominant-baseline="central">Đội đêm vui khi ở nửa ĐỐI DIỆN Sun.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMWE5YTZmZC1iNDZlLTQwMjEtYmE1Ny05ZjM1NjI2OTYxNjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJP2P57JXARlFan+Ztztk60AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ZTk4MjMxNy05YjcyLTRhNWItYTBiNi01ZDQ5ZWE4NzdmNWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4+q3cwn+57kawxJTBo0tOwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg0oZ3g/CF2UGwlGApw/48p/cJ9PwVUxdqiU9EKKa7h+CkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIT2lU/DGGEqysIvVEghRg8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPXbYKSK45Lofu+s4u6oyy16PimPEmRCxubQ13aimjhOZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWhYZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUxYTlhNmZkLWI0NmUtNDAyMS1iYTU3LTlmMzU2MjY5NjE2NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY1NTQzNGE5LTZiMjItNGNhZi1iODY5LTU2ZDA4MmU4NzE2YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDShneD8IXZQbCUYCnD/jyn9wn0/BVTF2qJT0QopruH4KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggnK0me23Vv6kOt6dzFuvLb/giFO9LLSRD/jk9hBc/2yuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+aXZPgkGtnUNzl2DhMJg/EpK+8GrHeDq/w4ssybKLjV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAEmJ1tWQm2Oh+jHL81wSbz/13phJxBZIx+VcGW9spJUBtktuJOvzNbZivq6Ds0JP6xEmfbrXw/GF1RGz2ASSIc=</c2pa:manifest></metadata></svg>
