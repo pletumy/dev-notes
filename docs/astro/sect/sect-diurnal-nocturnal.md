@@ -22,7 +22,7 @@ Quy ước: **[Sách]** = nội dung có trong trang sách. **[Bổ sung]** = m�
 >
 > - **Mặt Trời** được phân cho **ban ngày**, **sự mọc buổi sáng** (morning rising) và **các cung nam**. Đội thị vệ cầm giáo của nó là **Saturn và Jupiter**.
 > - **Mặt Trăng** được phân cho **ban đêm**, **sự mọc buổi chiều** (evening rising) và **các cung nữ**. Thị vệ cầm giáo của nó là **Mars và Venus**.
-> - **Mercury** được coi là mang bản chất **chung** (common). Khi mọc buổi sáng, nó "hoan hỷ" (rejoice) cùng Mặt Trời. Khi mọc buổi chiều, nó hoan hỷ cùng Mặt Trăng.
+> - **Mercury** được coi là mang bản chất **chung** (common). Khi mọc buổi sáng, nó "rejoice" (rejoice) cùng Mặt Trời. Khi mọc buổi chiều, nó rejoice cùng Mặt Trăng.
 >
 > — Paulus
 
@@ -107,8 +107,8 @@ Hình dưới minh họa lại ý của Paulus bằng một ngày trên bầu tr
 1. **Hình vẽ whole sign của mình đúng ý sách:** đường ASC nằm bên trong nhà 1 và hơi nghiêng, chính là đường chân trời theo độ.
 2. **Part of Fortune** mình tính theo sect khớp sách: Kennedy (ngày) dùng Asc + Moon − Sun, Picasso (đêm) dùng Asc + Sun − Moon.
 3. **Mercury (common)** theo Paulus:
-   - Kennedy: Mercury ở morning phase trong lá số ngày, nên "hoan hỷ cùng Sun".
-   - Picasso: Mercury ở evening phase trong lá số đêm, nên "hoan hỷ cùng Moon".
+   - Kennedy: Mercury ở morning phase trong lá số ngày, nên "rejoice cùng Sun".
+   - Picasso: Mercury ở evening phase trong lá số đêm, nên "rejoice cùng Moon".
    - [Bổ sung] Cách áp dụng này là của mình.
 4. **[Bổ sung] Phase và sect có thể không cùng chiều.** Ví dụ Moon của Kennedy ở morning phase (thuộc đội Sun) nhưng trong lá số ngày thì Moon nghịch sect. Mình chưa tìm thấy sách nói gì về trường hợp này, nên chỉ ghi nhận như một nhận xét.
 
@@ -125,7 +125,7 @@ Hình dưới minh họa lại ý của Paulus bằng một ngày trên bầu tr
 | Spear-bearing guards | Thị vệ cầm giáo |
 | Common | Chung (không thuộc hẳn phe nào) |
 | Morning rising / Evening rising | Mọc buổi sáng / Mọc buổi chiều |
-| Rejoice | Hoan hỷ (vui vẻ, hợp phe) |
+| Rejoice | rejoice (vui vẻ, hợp phe) |
 | Lot (Arabic Part) | Điểm Lot (Part of Fortune...) |
 
 ---
@@ -149,7 +149,7 @@ Hình dưới minh họa lại ý của Paulus bằng một ngày trên bầu tr
 
 ## 10. Những điểm nên kiểm tra lại
 
-- **[Bổ sung]** Việc gắn Mercury "hoan hỷ" với phase của Kennedy và Picasso là cách áp dụng của mình, bạn nên đối chiếu thêm với nguồn khác.
+- **[Bổ sung]** Việc gắn Mercury "rejoice" với phase của Kennedy và Picasso là cách áp dụng của mình, bạn nên đối chiếu thêm với nguồn khác.
 - **[Bổ sung]** Điểm 4 ở mục 7 (phase và sect không cùng chiều) mình chưa kiểm chứng trong sách.
 - Hình 3 chỉ là sơ đồ minh họa, số giờ trên hình (4h, 6h, 8h, 16h, 18h, 20h) là giá trị giả định.
 - Note `note_7` trước đây ghi "morning = phe ngày" như một quy ước của mình. Đoạn Paulus này xác nhận quy ước đó, nên có thể sửa note cũ cho khớp.
