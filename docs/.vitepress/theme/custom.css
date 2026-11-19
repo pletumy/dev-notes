@@ -1,0 +1,23 @@
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+.breadcrumb a {
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+}
+.breadcrumb a:hover {
+  color: var(--vp-c-brand-1);
+}
+.breadcrumb .sep {
+  color: var(--vp-c-text-3);
+}
+.breadcrumb .current {
+  color: var(--vp-c-text-1);
+  font-weight: 500;
+}

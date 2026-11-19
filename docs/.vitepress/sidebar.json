@@ -227,6 +227,24 @@
         ]
       },
       {
+        "text": "Zodiac",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Chương 10: Teucer về Aries và các decan",
+            "link": "/astro/zodiac/zodiac-signs-teucer-aries-decans"
+          },
+          {
+            "text": "Table 10: Đặc điểm 12 cung (decan)",
+            "link": "/astro/zodiac/zodiac-signs-table10-characteristics"
+          },
+          {
+            "text": "Chương 11: Zodiacal signs as configurations",
+            "link": "/astro/zodiac/chapter-11-zodiacal-signs-as-configurations"
+          }
+        ]
+      },
+      {
         "text": "Example Charts: Jackie & Picasso",
         "link": "/astro/charts/example-charts-note/example-charts-jackie-picasso"
       },
