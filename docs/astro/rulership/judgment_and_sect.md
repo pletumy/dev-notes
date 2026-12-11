@@ -1,7 +1,7 @@
 # Chương 18: Phán đoán (The Judgment) + Cách xác định phe (sect)
 
 > Nguồn: Demetra George, *Ancient Astrology in Theory and Practice, Vol. I*, Chương 18 (tr. 229–236)
-> Liên quan: [triplicity_and_bound_rulerships.md](triplicity_and_bound_rulerships.md), [bound_lord_quality_charts.md](bound_lord_quality_charts.md), exaltation lords (Chương 14)
+> Liên quan: `triplicity_and_bound_rulerships.md` (chưa có note), [bound_lord_quality_charts.md](bound_lord_quality_charts.md), exaltation lords (Chương 14)
 
 ---
 

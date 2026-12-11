@@ -124,6 +124,15 @@
     ]
   },
   {
+    "text": "AI",
+    "items": [
+      {
+        "text": "AI Engineering, Chương 1",
+        "link": "/ai/foundation"
+      }
+    ]
+  },
+  {
     "text": "Astro",
     "items": [
       {
@@ -249,8 +258,125 @@
         "link": "/astro/charts/example-charts-note/example-charts-jackie-picasso"
       },
       {
-        "text": "Sect: phe ngày và phe đêm",
-        "link": "/astro/sect/sect-note/sect-diurnal-nocturnal"
+        "text": "Sect & Planetary joys",
+        "items": [
+          {
+            "text": "Sect: phe ngày và phe đêm",
+            "link": "/astro/sect/sect-diurnal-nocturnal"
+          },
+          {
+            "text": "Sect: Diễn giải, Exercise 3 và 4",
+            "link": "/astro/sect/sect-interpretation-and-exercises-3-4"
+          },
+          {
+            "text": "Chương 7, ĐK 1: Rejoicing by Hemisphere",
+            "link": "/astro/sect/planetary-joys-1-rejoicing-by-hemisphere"
+          },
+          {
+            "text": "Chương 7, ĐK 2: Rejoicing by Zodiacal Sign",
+            "link": "/astro/sect/planetary-joys-2-rejoicing-by-zodiacal-sign"
+          },
+          {
+            "text": "Chương 7, ĐK 3: Rejoicing by Solar Phase",
+            "link": "/astro/sect/planetary-joys-3-rejoicing-by-solar-phase"
+          },
+          {
+            "text": "Chương 7–8: Tổng kết và Judging",
+            "link": "/astro/sect/planetary-joys-4-summary-and-judging"
+          }
+        ]
+      },
+      {
+        "text": "Planetary reception",
+        "items": [
+          {
+            "text": "Chương 13 (1): Guest, Host, Mutual Reception",
+            "link": "/astro/planets/planetary-reception/chapter-13-part-1-guest-host-and-mutual-reception"
+          },
+          {
+            "text": "Chương 13 (2): Example Charts",
+            "link": "/astro/planets/planetary-reception/chapter-13-part-2-example-charts"
+          }
+        ]
+      },
+      {
+        "text": "Rulership",
+        "items": [
+          {
+            "text": "Chương 14: Exaltation Lords",
+            "link": "/astro/rulership/exaltation_lords"
+          },
+          {
+            "text": "Chương 18: Phán đoán và sect",
+            "link": "/astro/rulership/judgment_and_sect"
+          },
+          {
+            "text": "Bound lord quality charts",
+            "link": "/astro/rulership/bound_lord_quality_charts"
+          },
+          {
+            "text": "Rubric chấm điểm tình trạng hành tinh",
+            "link": "/astro/rulership/planet_condition_rubric"
+          }
+        ]
+      },
+      {
+        "text": "Solar phase",
+        "items": [
+          {
+            "text": "Chương 20–21: Solar Phase Cycle",
+            "link": "/astro/solar/solar_phase_cycle"
+          },
+          {
+            "text": "Chương 22: Tốc độ, chiều đi",
+            "link": "/astro/solar/planetary_speed_direction"
+          },
+          {
+            "text": "Chương 23: Visibility at the Horizon",
+            "link": "/astro/solar/visibility_at_horizon"
+          },
+          {
+            "text": "Chương 24: Planetary Phases",
+            "link": "/astro/solar/planetary_phases"
+          },
+          {
+            "text": "Chương 25: Final Overview",
+            "link": "/astro/solar/final_overview_solar_phase"
+          }
+        ]
+      },
+      {
+        "text": "Lunar",
+        "items": [
+          {
+            "text": "Chương 28: Special Lunar Considerations",
+            "link": "/astro/lunar/special_lunar_considerations"
+          },
+          {
+            "text": "Chương 29: Lunar Phases",
+            "link": "/astro/lunar/lunar_phases"
+          },
+          {
+            "text": "Chương 30: Bonding",
+            "link": "/astro/lunar/bonding"
+          },
+          {
+            "text": "Chương 31: Phases and Illnesses",
+            "link": "/astro/lunar/phases_and_illnesses"
+          },
+          {
+            "text": "Chương 32: Nodes, Bendings, Eclipses",
+            "link": "/astro/lunar/nodes_bendings_eclipses"
+          },
+          {
+            "text": "Chương 34: Zodiacal Releasing",
+            "link": "/astro/lunar/zodiacal_releasing"
+          },
+          {
+            "text": "Chương 35–37: PNL, Final Judgment",
+            "link": "/astro/lunar/pnl_final_judgment_summary"
+          }
+        ]
       }
     ]
   },

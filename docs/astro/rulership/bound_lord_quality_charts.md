@@ -1,7 +1,7 @@
 xd# Áp dụng thang chất lượng bound lord vào Lá số I và II
 
 > Nguồn: Demetra George, *Ancient Astrology in Theory and Practice, Vol. I*, Chương 16 (tr. 216–217)
-> Liên quan: [triplicity_and_bound_rulerships.md](triplicity_and_bound_rulerships.md), exaltation lords (Chương 14), sect
+> Liên quan: `triplicity_and_bound_rulerships.md` (chưa có note), exaltation lords (Chương 14), sect
 
 ---
 

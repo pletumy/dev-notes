@@ -12,6 +12,7 @@ export default defineConfig({
       { text: "Home", link: "/" },
       { text: "Cloud", link: "/cloud/" },
       { text: "SWE", link: "/swe/" },
+      { text: "AI", link: "/ai/foundation" },
       { text: "Astro", link: "/astro/" },
       { text: "Philosophy", link: "/philosophy/" },
     ],

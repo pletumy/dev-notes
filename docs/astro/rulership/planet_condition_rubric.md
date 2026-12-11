@@ -1,7 +1,7 @@
 # Rubric chấm điểm tình trạng hành tinh theo rulership (v1)
 
 > Dựa trên: Demetra George, *Ancient Astrology Vol. I*, Chương 14–18
-> Liên quan: [triplicity_and_bound_rulerships.md](triplicity_and_bound_rulerships.md), [bound_lord_quality_charts.md](bound_lord_quality_charts.md), [judgment_and_sect.md](judgment_and_sect.md)
+> Liên quan: `triplicity_and_bound_rulerships.md` (chưa có note), [bound_lord_quality_charts.md](bound_lord_quality_charts.md), [judgment_and_sect.md](judgment_and_sect.md)
 > Phạm vi: **chỉ hạng mục rulership theo cung** (Chương 18). Chưa tính solar phase, nhà góc/cadent, aspect với sao tốt/xấu, v.v.
 
 ---

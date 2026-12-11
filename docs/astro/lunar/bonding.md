@@ -1,7 +1,7 @@
 # Chương 30: Bonding và Moon under the bond
 
 > Nguồn: Demetra George, *Ancient Astrology in Theory and Practice, Vol. I*, Chương 30 (tr. 341–344)
-> Liên quan: [lunar_phases.md](lunar_phases.md) (Chương 29), [special_lunar_considerations.md](../lunar/special_lunar_considerations.md) (Chương 28), [visibility](../visibility/) (under the beams, cazimi)
+> Liên quan: [lunar_phases.md](lunar_phases.md) (Chương 29), [special_lunar_considerations.md](../lunar/special_lunar_considerations.md) (Chương 28), [visibility_at_horizon.md](../solar/visibility_at_horizon.md) (under the beams, cazimi)
 
 Ghi chú đi theo **4 bước nhỏ**. Những thuật ngữ không có bản dịch tiếng Việt chính xác thì **giữ nguyên tiếng Anh**.
 

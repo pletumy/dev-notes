@@ -1,7 +1,7 @@
 # Chương 31: Phases and Illnesses of the Moon (Pha trăng và bệnh tật)
 
 > Nguồn: Demetra George, *Ancient Astrology in Theory and Practice, Vol. I*, Chương 31 (tr. 347–349)
-> Liên quan: [bonding.md](bonding.md) (Chương 30), [lunar_phases.md](lunar_phases.md) (Chương 29), [planetary_speed](../planetary_speed/) (tốc độ hành tinh)
+> Liên quan: [bonding.md](bonding.md) (Chương 30), [lunar_phases.md](lunar_phases.md) (Chương 29), [planetary_speed_direction.md](../solar/planetary_speed_direction.md) (tốc độ hành tinh)
 
 Ghi chú đi theo **4 bước nhỏ**. Những thuật ngữ không có bản dịch tiếng Việt chính xác thì **giữ nguyên tiếng Anh**.
 
