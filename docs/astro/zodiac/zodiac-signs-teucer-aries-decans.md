@@ -12,7 +12,7 @@ Quy ước: **[Sách]** = bản dịch sát nguyên văn. **[Giải]** = giải 
 - Aries theo Teucer: decan 1 Mars, decan 2 Sun, decan 3 Venus.
 - Trong thực hành: decan dùng vừa phải, phần cơ thể thì đại chúng dùng nhiều nhất.
 
-![Hai lớp chia của Aries](images/teucer-aries-2-layers.svg)
+![Hai lớp chia của Aries](../images/teucer-aries-2-layers.svg)
 
 ---
 

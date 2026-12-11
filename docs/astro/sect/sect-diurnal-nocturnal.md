@@ -33,7 +33,7 @@ Quy ước: **[Sách]** = nội dung có trong trang sách. **[Bổ sung]** = m�
 - **[Bổ sung]** Bộ ba này trùng với hai điều kiện đầu của Chương 5 (giới tính của cung và solar phase). Vì thế một hành tinh có thể bị lệch ở điều kiện này nhưng không lệch ở điều kiện kia.
 
 ### Hình 2: Hai "đội" của Paulus
-![Hai đội](images/sect2-two-teams.svg)
+![Hai đội](../images/sect2-two-teams.svg)
 
 ---
 
@@ -67,7 +67,7 @@ Quy ước: **[Sách]** = nội dung có trong trang sách. **[Bổ sung]** = m�
 **[Bổ sung]** "Ngày/đêm" ở đây nghĩa là Sun ở trên hay dưới đường chân trời, không phải số giờ trên đồng hồ. Nếu sinh sát lúc mặt trời mọc hoặc lặn, hoặc vào mùa có ngày rất dài/ngắn, nên kiểm theo độ của Sun và trục ASC/DSC.
 
 ### Hình 1: Ngày/đêm trên hai lá số thật
-![Ngày và đêm](images/sect1-day-night.svg)
+![Ngày và đêm](../images/sect1-day-night.svg)
 
 - Đường đỏ dày = chân trời (ASC–DSC theo độ thật). Nửa vàng = trên chân trời, nửa xanh xám = dưới chân trời.
 - Viền xanh = cùng sect với lá số, viền đỏ = nghịch sect, viền xám = Mercury.
@@ -94,7 +94,7 @@ Quy ước: **[Sách]** = nội dung có trong trang sách. **[Bổ sung]** = m�
 
 Hình dưới minh họa lại ý của Paulus bằng một ngày trên bầu trời.
 
-![Morning và evening](images/sect3-morning-evening.svg)
+![Morning và evening](../images/sect3-morning-evening.svg)
 
 - **Morning**: hành tinh có kinh độ **nhỏ hơn** Sun (tối đa 180°). Nó mọc **trước** Sun nên thấy lúc rạng đông (như "sao Mai"). Thuộc đội Sun, **nam hóa**.
 - **Evening**: hành tinh có kinh độ **lớn hơn** Sun. Nó mọc **sau** Sun nên thấy lúc hoàng hôn (như "sao Hôm"). Thuộc đội Moon, **nữ hóa**.

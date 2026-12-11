@@ -27,7 +27,7 @@ Quy ước: **[Sách]** = nội dung có trong trang sách (bản dịch ý củ
 
 **Giải thích:** 12 cung chia đều 6 + 6: sáu cung "ngày/nam" và sáu cung "đêm/nữ". Hình dưới tô màu để bạn thấy sáu cung nam (vàng) và sáu cung nữ (xanh).
 
-![Sect rejoicing by sign](images/joys2-zodiacal-sign.svg)
+![Sect rejoicing by sign](../images/joys2-zodiacal-sign.svg)
 
 ---
 

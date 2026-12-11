@@ -45,7 +45,7 @@ Ba file đi kèm: [1 hemisphere](planetary-joys-1-rejoicing-by-hemisphere.md), [
 
 ### Bảng tổng hợp ba điều kiện (từ phần tính của mình, khớp sách 0 sai lệch)
 
-![Summary grid](images/joys4-summary-grid.svg)
+![Summary grid](../images/joys4-summary-grid.svg)
 
 | Hành tinh | Kennedy: Nửa / Cung / Phase | Picasso: Nửa / Cung / Phase |
 |---|---|---|

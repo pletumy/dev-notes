@@ -135,7 +135,7 @@ Mars là hành tinh nam duy nhất thuộc phe đêm.
 
 ### Hình: 12 sign nam và nữ xen kẽ
 
-![Giới tính của 12 sign](images/01-sign-gender-wheel.svg)
+![Giới tính của 12 sign](../../images/01-sign-gender-wheel.svg)
 
 ### Phân tích
 
@@ -189,7 +189,7 @@ Mars là hành tinh nam duy nhất thuộc phe đêm.
 
 ### Hình: Table 8 vẽ lại và đặt trên một thang
 
-![Table 8 và thang nữ đến nam](images/02-gender-range-table8.svg)
+![Table 8 và thang nữ đến nam](../../images/02-gender-range-table8.svg)
 
 ### Phân tích
 

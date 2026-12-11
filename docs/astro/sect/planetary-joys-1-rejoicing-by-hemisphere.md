@@ -67,7 +67,7 @@ Có 3 điều kiện rejoice theo sect: (1) nửa bầu trời (file này), (2) 
 
 ### Hình minh họa: hai lá số thật
 
-![Rejoicing by hemisphere](images/joys1-hemisphere.svg)
+![Rejoicing by hemisphere](../images/joys1-hemisphere.svg)
 
 - Đường đỏ dày là chân trời (ASC–DSC). Nó cắt ngang giữa nhà 1 và nhà 7, không nằm ở ranh giới nhà.
 - Màu vàng là nửa trên, màu xanh xám là nửa dưới.

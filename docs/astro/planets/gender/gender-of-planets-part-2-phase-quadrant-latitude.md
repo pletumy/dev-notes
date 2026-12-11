@@ -34,7 +34,7 @@
 
 ### Hình 1: Figure 5 vẽ lại, có thêm các vùng 15° và 120°
 
-![Hành tinh buổi sáng và buổi chiều](images/03-morning-evening-planets.svg)
+![Hành tinh buổi sáng và buổi chiều](../../images/03-morning-evening-planets.svg)
 
 **Cách đọc hình:**
 - Bánh xe đã **xoay sao cho Sun nằm ở Asc** (bên trái, giờ mặt trời mọc).
@@ -45,7 +45,7 @@
 
 ### Hình 2: Quy tắc theo số độ
 
-![Quy tắc số độ buổi sáng và buổi chiều](images/04-morning-evening-longitude-rule.svg)
+![Quy tắc số độ buổi sáng và buổi chiều](../../images/04-morning-evening-longitude-rule.svg)
 
 ### Phân tích
 
@@ -99,7 +99,7 @@ Sách nói vùng điều chỉnh kéo dài "tới độ 120 hoặc ngay trước
 
 ### Hình 3: Figure 6 vẽ lại, có house và hướng chuyển động
 
-![Bốn góc phần tư nam và nữ](images/05-masculine-feminine-quadrants.svg)
+![Bốn góc phần tư nam và nữ](../../images/05-masculine-feminine-quadrants.svg)
 
 (Lá số của sách: Asc 17° Scorpio, MC 28° Leo, Dsc 17° Taurus, IC 28° Aquarius. Hình chia mỗi góc phần tư thành 3 house đều nhau cho dễ nhìn.)
 
@@ -143,7 +143,7 @@ Kiểm tra với lá số của sách: MC 28° Leo (148°), Asc 17° Scorpio (22
 
 ### Hình 4: Vĩ độ khác declination như thế nào
 
-![Celestial latitude và declination](images/06-celestial-latitude.svg)
+![Celestial latitude và declination](../../images/06-celestial-latitude.svg)
 
 ### Phân tích
 

@@ -36,9 +36,9 @@ Quy ước: **[Sách]** = dịch sát bảng. **[Giải]** = giải thích của
 
 **Ảnh bảng chi tiết (gộp đủ các hàng của Table 10):**
 
-![Bảng 1: cấu trúc, dignity, decan, cơ thể](images/table10-12-signs-1-structure-decans.png)
+![Bảng 1: cấu trúc, dignity, decan, cơ thể](../images/table10-12-signs-1-structure-decans.png)
 
-![Bảng 2: bản chất, miền, bệnh, tính cách, ngoại hình](images/table10-12-signs-2-traits.png)
+![Bảng 2: bản chất, miền, bệnh, tính cách, ngoại hình](../images/table10-12-signs-2-traits.png)
 
 *Ghi chú: Leo, Virgo, Libra trong sách không liệt kê bệnh riêng, chỉ ghi bộ phận cơ thể.*
 

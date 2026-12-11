@@ -49,13 +49,13 @@ Sign không hoạt động riêng lẻ mà thuộc các **"gia đình"** có chu
 
 → Hai sign **cùng một nhóm** luôn "nhìn thấy" nhau. Ví dụ Aries và Leo cùng nhóm lửa nên trine nhau; Aries và Cancer cùng nhóm tropical nên square nhau.
 
-![Mỗi hình là một aspect](images/04-polygons-and-aspects.svg)
+![Mỗi hình là một aspect](../images/04-polygons-and-aspects.svg)
 
 ---
 
 ## 2. Lục giác: giới tính (polarity)
 
-![Lục giác: hai nhóm giới tính](images/01-hexagon-gender.svg)
+![Lục giác: hai nhóm giới tính](../images/01-hexagon-gender.svg)
 
 **[Sách]**
 
@@ -92,7 +92,7 @@ Người hiện đại gọi ba nhóm là cardinal, fixed, mutable. Người the
 
 ### 3.2. Ba nhóm
 
-![Hình vuông: ba nhóm quadruplicity](images/02-square-quadruplicity.svg)
+![Hình vuông: ba nhóm quadruplicity](../images/02-square-quadruplicity.svg)
 
 | | Tropical (cardinal) | Solid (fixed) | Bi-corporeal (mutable) |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Người hiện đại gọi ba nhóm là cardinal, fixed, mutable. Người the
 
 ### 4.1. Bốn nhóm
 
-![Tam giác: bốn nhóm nguyên tố](images/03-triangle-triplicity.svg)
+![Tam giác: bốn nhóm nguyên tố](../images/03-triangle-triplicity.svg)
 
 **[Sách]** Tam giác đều vẽ vào vòng hoàng đạo nối **4 nhóm, mỗi nhóm 3 sign**, gọi là **trigon** hoặc **triplicity**. Hai từ dùng thay nhau, cùng chỉ một khái niệm.
 

@@ -24,7 +24,7 @@ Quy ước: **[Sách]** = nội dung có trong trang sách (bản dịch ý củ
 - Bản đầy đủ của quy tắc (hành tinh phải cách Sun khoảng **15° đến ~120°** thì mới tính) sẽ đến sau. Lúc này sách bảo: **giữ đơn giản**, chỉ xét trước hay sau Sun.
 
 ### Hình
-![Rejoicing by solar phase](images/joys3-solar-phase.svg)
+![Rejoicing by solar phase](../images/joys3-solar-phase.svg)
 
 Hình vẽ đường Sun – điểm đối xứng, tô hai nửa morning/evening và đánh dấu ✓ ✗ cho Jupiter, Saturn, Venus, Mars.
 

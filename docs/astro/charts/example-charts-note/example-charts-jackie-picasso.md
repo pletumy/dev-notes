@@ -36,12 +36,12 @@ Quy ước: **[Sách]** = nội dung có trong trang sách. **[Bổ sung]** = m�
 ## 2. Hai lá số vẽ lại (whole sign)
 
 ### Figure 7. Jacqueline Kennedy Onassis
-![Jackie](images/fig7-jackie-kennedy-onassis.svg)
+![Jackie](../../images/fig7-jackie-kennedy-onassis.svg)
 
 Dữ liệu đọc từ hình: Asc 17°58' Scorpio, MC 28°54' Leo. **Lá số ngày** (Sun ở nhà 10, trên đường chân trời).
 
 ### Figure 8. Pablo Picasso
-![Picasso](images/fig8-pablo-picasso.svg)
+![Picasso](../../images/fig8-pablo-picasso.svg)
 
 Dữ liệu đọc từ hình: Asc 5°38' Leo, MC 25°04' Aries. **Lá số đêm** (Sun ở nhà 4, dưới đường chân trời).
 
@@ -63,10 +63,10 @@ Kiểm tra số liệu: Part of Fortune mình tính ra khớp với sách (Jacki
 - Kennedy: 4 khoảng giữa các trục là 101° / 79° / 101° / 79°. Picasso: 79° / 101° / 79° / 101°.
 
 **Kennedy: Hình A**
-![Kennedy A](images/fig7a-axes.svg)
+![Kennedy A](../../images/fig7a-axes.svg)
 
 **Picasso: Hình A**
-![Picasso A](images/fig8a-axes.svg)
+![Picasso A](../../images/fig8a-axes.svg)
 
 ### (2) Morning / evening
 So từng hành tinh với **Sun** trên vòng hoàng đạo:
@@ -86,10 +86,10 @@ So từng hành tinh với **Sun** trên vòng hoàng đạo:
 Mercury của Kennedy cách Sun chỉ 3° nhưng vẫn ở bên xanh, nên sách gọi là "morning-phase Mercury". Với Picasso, Saturn cách Sun 173°, chỉ cách ranh giới xanh/hồng khoảng 7° nhưng vẫn thuộc morning. Jupiter và Saturn của Picasso đều retrograde, điều bình thường khi hành tinh ở gần đối diện Sun.
 
 **Kennedy: Hình B**
-![Kennedy B](images/fig7b-phase.svg)
+![Kennedy B](../../images/fig7b-phase.svg)
 
 **Picasso: Hình B**
-![Picasso B](images/fig8b-phase.svg)
+![Picasso B](../../images/fig8b-phase.svg)
 
 ### (3) Quadrant "theo nhà" và "theo độ"
 Hai trục chia lá số thành 4 góc phần tư. Theo sách (Bảng 7): ASC→MC và DSC→IC là **nam**, MC→DSC và IC→ASC là **nữ**. Có hai cách xác định hành tinh nằm ở quadrant nào:
@@ -101,10 +101,10 @@ Hai cách chỉ khác nhau với hành tinh nằm gần trục:
 - **Picasso:** hai cách cho kết quả giống nhau ở cả 7 hành tinh. Venus ở quadrant nữ (nhà 3), sáu hành tinh còn lại ở quadrant nam. Sun cách IC khoảng 7.6° nhưng vẫn cùng quadrant với nhà 4.
 
 **Kennedy: Hình C**
-![Kennedy C](images/fig7c-quadrants.svg)
+![Kennedy C](../../images/fig7c-quadrants.svg)
 
 **Picasso: Hình C**
-![Picasso C](images/fig8c-quadrants.svg)
+![Picasso C](../../images/fig8c-quadrants.svg)
 
 ---
 
