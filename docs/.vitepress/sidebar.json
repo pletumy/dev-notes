@@ -254,6 +254,40 @@
         ]
       },
       {
+        "text": "Aspect",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Chương 38: Aspects, điệu nhảy vũ trụ",
+            "link": "/astro/aspect/aspects_cosmic_dance"
+          },
+          {
+            "text": "Chương 39: Whole Sign Aspects",
+            "link": "/astro/aspect/whole_sign_aspects"
+          },
+          {
+            "text": "Chương 40: Luận giải aspect theo cung",
+            "link": "/astro/aspect/whole_sign_interpretation"
+          },
+          {
+            "text": "Chương 41–42: Aspect Relations, Bonification và Maltreatment",
+            "link": "/astro/aspect/aspect_relations_bonification_maltreatment"
+          },
+          {
+            "text": "Chương 43: Coming Together",
+            "link": "/astro/aspect/coming_together"
+          },
+          {
+            "text": "Chương 44: Superior Aspects",
+            "link": "/astro/aspect/superior_aspects"
+          },
+          {
+            "text": "Chương 45–47: Overcoming, Hurling Rays và Maltreatment",
+            "link": "/astro/aspect/overcoming_hurling_rays"
+          }
+        ]
+      },
+      {
         "text": "Example Charts: Jackie & Picasso",
         "link": "/astro/charts/example-charts-note/example-charts-jackie-picasso"
       },
